@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Hide admin and internal stuff from search engines
+Disallow: /admin
+Disallow: /admin/
+Disallow: /download/
+Disallow: /api/internal
+
+# Sitemap location
+Sitemap: http://127.0.0.1:8000/sitemap.xml
